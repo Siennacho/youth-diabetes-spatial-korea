@@ -1,0 +1,2 @@
+﻿shapefile_총시군구수,long_format_고유SIG_KOR수,매칭_성공수,매칭_성공률(%),long_미매칭수,shp_미매칭수,merge_전략,비고
+252,298,249,83.56,48,3,FULL_NM (시도명+시군구명) 문자열 매칭,SIG_CD 코드체계 불일치로 지역명 기준 merge 사용

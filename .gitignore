@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# 대용량 데이터 파일 (원본 데이터는 git에 올리지 않음)
+데이터/
+data_raw/
+
+# 중간 산출물 중 대용량
+data_intermediate/standardized_long_format.csv
+data_intermediate/region_code_candidates.csv
+
+# 지도 파일 (용량 큼)
+data_clean/clean_boundary.geojson
+data_clean/clean_boundary.gpkg
+
+# 인터랙티브 지도 HTML (GeoJSON 내장으로 수백 MB)
+outputs/maps/*.html
+
+# 이미지 산출물 (선택적 제외 — 올리고 싶으면 주석 처리)
+# outputs/maps/*.png
+# outputs/spatial/*.png
+
+# 로그
+outputs/logs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# 환경변수
+.env
