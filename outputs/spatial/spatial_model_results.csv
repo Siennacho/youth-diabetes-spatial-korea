@@ -1,0 +1,14 @@
+﻿모델,변수,계수,p값,유의도
+Spatial Lag,const,8.5416,0.0,***
+Spatial Lag,청년인구비율,-0.0012,0.7127,
+Spatial Lag,청년_고용률,-0.0005,0.829,
+Spatial Lag,ln_1인당_GRDP,-0.0221,0.4893,
+Spatial Lag,ln_인구천명당_요양기관수,0.7229,0.0,***
+Spatial Lag,ln_체육시설수,0.0367,0.1356,
+Spatial Lag,rho,0.0083,0.3503,
+Spatial Error,const,8.5594,0.0,***
+Spatial Error,청년인구비율,0.0027,0.499,
+Spatial Error,청년_고용률,-0.0011,0.6685,
+Spatial Error,ln_1인당_GRDP,-0.0481,0.1329,
+Spatial Error,ln_인구천명당_요양기관수,0.793,0.0,***
+Spatial Error,ln_체육시설수,0.0384,0.1151,
